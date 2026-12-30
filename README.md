@@ -4,6 +4,8 @@ LoanShark is a Blazor WebAssembly loan calculator. It estimates monthly payments
 
 The app runs entirely in the browser. There is no backend, database, or API.
 
+**Live site:** [https://justarunsthing-loanshark-blazor.onrender.com/](https://justarunsthing-loanshark-blazor.onrender.com/)
+
 ## Pages
 
 | Path | Description |
@@ -38,6 +40,8 @@ The static site files are written to `publish/wwwroot`.
 ## Deploy to Render
 
 This repo is set up as a Render **Static Site**. Render does not include the .NET SDK, so the build installs it first.
+
+The deployed site is [https://justarunsthing-loanshark-blazor.onrender.com/](https://justarunsthing-loanshark-blazor.onrender.com/).
 
 ### Blueprint (recommended)
 
