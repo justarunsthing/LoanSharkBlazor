@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=https://render.com/schema/render.yaml.json
+services:
+  - type: web
+    name: loansharkblazor
+    runtime: static
+    buildCommand: bash build.sh
+    staticPublishPath: publish/wwwroot
+    autoDeployTrigger: commit
+    envVars:
+      - key: SKIP_INSTALL_DEPS
+        value: "true"
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html
+    headers:
+      - path: /**/*.wasm
+        name: Content-Type
+        value: application/wasm
